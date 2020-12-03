@@ -2,10 +2,10 @@ Build Instructions [windows](https://firefox-source-docs.mozilla.org/setup/windo
 
 pour mettre a jour le code `hg --verbose pull -u`
 
-Récupére les source en francais `hg clone http://hg.mozilla.org/l10n-central/fr`
+Récupére les source en français `hg clone http://hg.mozilla.org/l10n-central/fr`
 
 Compiler un language pack `./mach build langpack-fr`
 
-Créer un programme d'installation `./mach package`
+Créer un programme d'installation classique en en-US `./mach package`
 
 Créer un programme d'installation dans un language spécifique `./mach build installers-fr`
