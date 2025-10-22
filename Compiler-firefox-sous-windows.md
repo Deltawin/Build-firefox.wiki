@@ -2,7 +2,7 @@ Build Instructions [windows](https://firefox-source-docs.mozilla.org/setup/windo
 
 pour mettre a jour le code `git pull origin main`
 
-Récupére les source en français `hg clone http://hg.mozilla.org/l10n-central/fr`
+Récupére les source en français `hg clone https://hg.mozilla.org/l10n-central/fr ../l10n-central/fr`
 
 Compiler un language pack `./mach build langpack-fr`
 
