@@ -1,6 +1,6 @@
 Build Instructions [windows](https://firefox-source-docs.mozilla.org/setup/windows_build.html)
 
-pour mettre a jour le code `hg --verbose pull -u`
+pour mettre a jour le code `git pull origin main`
 
 Récupére les source en français `hg clone http://hg.mozilla.org/l10n-central/fr`
 
